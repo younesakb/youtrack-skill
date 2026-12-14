@@ -1,0 +1,26 @@
+{
+  "name": "youtrack-skill",
+  "version": "2.2.0",
+  "description": "YouTrack Agent Skill for Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode and more: read and update YouTrack issues from a session. Install with npx.",
+  "type": "module",
+  "bin": {
+    "youtrack-skill": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": ["youtrack", "agent-skills", "claude-code", "codex", "gemini-cli", "copilot", "opencode", "skill", "jetbrains", "issue-tracker"],
+  "author": "younesakb",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/younesakb/youtrack-skill.git"
+  },
+  "homepage": "https://github.com/younesakb/youtrack-skill#readme",
+  "bugs": "https://github.com/younesakb/youtrack-skill/issues",
+  "private": true
+}
